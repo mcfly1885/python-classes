@@ -50,4 +50,6 @@ print("Roll result: " + str(result))
 
 The class was tested with [pytest](test_dice.py).
 
-[Back to Home Page](./README.md)
+
+[Back to Home Page](/README.md)
+
